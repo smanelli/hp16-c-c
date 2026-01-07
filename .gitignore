@@ -1,0 +1,12 @@
+# Build artifacts
+hp16c
+*.o
+
+# Editor
+*.swp
+*~
+.vscode/
+.idea/
+
+# OS
+.DS_Store
